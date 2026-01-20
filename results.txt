@@ -1,0 +1,14 @@
+TOTAL FILAS: 501
+FILAS VALIDAS: 499
+FILAS DESCARTADAS: 2
+
+NUM1 -> Estadisticas {suma = 4069992.0, promedio = 8156.296593186373, desviacion = 17717.528316995442, mediana = 3599.0, minimo = 849.0, maximo = 227999.0}
+NUM2 -> Estadisticas {suma = 6650690.0, promedio = 13328.036072144288, desviacion = 24637.78301549345, mediana = 6900.0, minimo = 1750.0, maximo = 280000.0}
+
+L = 20
+PAD_CHAR = '_'
+
+EJEMPLOS TEXTO:
+Standard Smartwatch -> STANDARD SMARTWATCH_
+Standard Smartwatch -> STANDARD SMARTWATCH_
+Standard Smartwatch -> STANDARD SMARTWATCH_
